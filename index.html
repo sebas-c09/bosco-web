@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="es-CO" data-type="service" data-theme="night">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Bosco Hábitat Rural · Casas de campo en Ibagué y el Tolima</title>
+  <meta name="description" content="Bosco Hábitat Rural SAS diseña y construye casas de campo llave en mano en Ibagué y el Tolima: lote, licencia, obra, piscina y entrega con un solo contrato.">
+  <meta name="page-type" content="service">
+  <meta name="site-kind" content="other">
+  <meta name="theme-color" content="#0f120d">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CO">
+  <meta property="og:title" content="Bosco Hábitat Rural · Casas de campo en el Tolima">
+  <meta property="og:description" content="Del potrero a la casa terminada: diseño, licencia, obra y entrega con un solo contrato.">
+  <meta property="og:image" content="img/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f120d'/%3E%3Cpath d='M6 24h20M9 24V14l7-6 7 6v10M16 24v-7' fill='none' stroke='%23d77548' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+
+  <!-- Tema antes de pintar: lo guardado, o Día de 6:00 a 18:00 y Noche el resto -->
+  <script>
+    (function(){var d=document.documentElement,t=null;try{t=localStorage.getItem('bosco-tema')}catch(e){}
+    if(t!=='day'&&t!=='night'){var h=new Date().getHours();t=(h>=6&&h<18)?'day':'night'}
+    d.dataset.theme=t;d.classList.add('js')})();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="preload" as="image" href="img/niebla.avif" type="image/avif" fetchpriority="high" imagesrcset="img/niebla-m.avif 1100w, img/niebla.avif 1920w" imagesizes="(max-aspect-ratio: 1/1) 178vh, 100vw">
+  <link rel="stylesheet" href="css/bosco.css?v=11">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<!-- ================= CABECERA ================= -->
+<header class="bar" id="bar">
+  <div class="wrap bar__in">
+    <a class="logo" href="#inicio" aria-label="Bosco Hábitat Rural, inicio">
+      <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M5 33h30M10 33V19l10-9 10 9v14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 33V22M16 26l4-4 4 4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="logo__txt"><b>Bosco</b><small>Hábitat Rural</small></span>
+    </a>
+    <nav class="bar__nav" aria-label="Principal">
+      <a href="#obra">La obra</a>
+      <a href="#antes-despues">Antes y después</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#proceso">Proceso</a>
+      <a href="#preguntas">Preguntas</a>
+    </nav>
+    <button class="theme" id="themeBtn" type="button" aria-label="Cambiar a modo día">
+      <span class="theme__track" aria-hidden="true">
+        <svg class="theme__sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.3M12 19.2v2.3M2.5 12h2.3M19.2 12h2.3M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+        <svg class="theme__moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+        <i class="theme__knob"></i>
+      </span>
+      <span class="theme__lbl" id="themeLbl">Noche</span>
+    </button>
+    <a class="btn btn--sm bar__cta" href="#contacto">Cotizar mi casa</a>
+    <button class="burger" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span><span></span></button>
+  </div>
+</header>
+<div class="menu" id="menu" hidden>
+  <nav aria-label="Menú móvil">
+    <a href="#obra">La obra</a>
+    <a href="#antes-despues">Antes y después</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#proceso">Proceso</a>
+    <a href="#preguntas">Preguntas</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+  <a class="btn" href="#contacto">Cotizar mi casa</a>
+</div>
+
+<!-- Rótulo de plano (decorativo): marca la etapa de la obra -->
+<aside class="rotulo" id="rotulo" aria-hidden="true">
+  <div class="rotulo__row"><span>Bosco Hábitat Rural SAS</span><span>Ibagué · Tolima</span></div>
+  <div class="rotulo__row rotulo__main"><span class="rotulo__n" id="rotN">01</span><span class="rotulo__t" id="rotT">Lote</span></div>
+  <div class="rotulo__row"><span>Etapa <b id="rotL">01</b> de 08</span><span>1.285 msnm</span></div>
+</aside>
+
+<main id="contenido">
+
+<!-- ================= 1 · APERTURA: niebla → casa ================= -->
+<section class="open" id="inicio" data-sheet="01|Apertura" aria-labelledby="h-open">
+  <div class="open__stick">
+    <div class="open__box" id="openBox" aria-hidden="true">
+      <picture class="open__layer"><source type="image/avif" srcset="img/clara-m.avif 1100w, img/clara.avif 1920w" sizes="(max-aspect-ratio: 1/1) 178vh, 100vw"><img src="img/clara.webp" alt="" width="1920" height="1072"></picture>
+      <picture class="open__layer open__fog" id="openFog"><source type="image/avif" srcset="img/niebla-m.avif 1100w, img/niebla.avif 1920w" sizes="(max-aspect-ratio: 1/1) 178vh, 100vw"><img src="img/niebla.webp" alt="" width="1920" height="1072" fetchpriority="high"></picture>
+      <div class="open__word" id="openWord"><span>B</span><span>O</span><span>S</span><span>C</span><span>O</span></div>
+      <picture class="open__layer open__front"><source srcset="img/clara-frente-m.webp 1100w, img/clara-frente.webp 1920w" sizes="(max-aspect-ratio: 1/1) 178vh, 100vw"><img src="img/clara-frente.webp" alt="" width="1920" height="1072" id="frontClear"></picture>
+      <picture class="open__layer open__front"><source srcset="img/niebla-frente-m.webp 1100w, img/niebla-frente.webp 1920w" sizes="(max-aspect-ratio: 1/1) 178vh, 100vw"><img src="img/niebla-frente.webp" alt="" width="1920" height="1072" id="frontFog"></picture>
+    </div>
+    <div class="open__scrim" aria-hidden="true"></div>
+    <div class="wrap open__copy">
+      <h1 id="h-open" class="open__h" data-enter>Casas de campo en el Tolima, <span class="soft">construidas desde el lote.</span></h1>
+      <div class="open__foot" data-enter>
+        <p class="open__lead">Diseño, licencia, obra y entrega de llaves en Ibagué y sus alrededores, con un solo contrato.</p>
+        <div class="actions">
+          <a class="btn" href="#contacto">Cotizar mi casa</a>
+          <a class="btn btn--line" href="#obra">Ver la obra</a>
+        </div>
+      </div>
+    </div>
+    <div class="open__cue" aria-hidden="true"><i></i><span>Baje despacio</span></div>
+  </div>
+</section>
+
+<!-- ================= 2 · LA OBRA: construcción con el scroll ================= -->
+<section class="obra" id="obra" data-sheet="02|La obra" aria-labelledby="h-obra">
+  <div class="obra__stick">
+    <div class="obra__stage" id="stage" aria-hidden="true">
+      <picture class="shot" data-k="1"><source type="image/avif" srcset="img/s01-m.avif 1100w, img/s01.avif 1920w" sizes="(max-aspect-ratio: 1/1) 178vh, 100vw"><img src="img/s01.webp" alt="" width="1920" height="1072" loading="lazy" decoding="async"></picture>
+      <picture class="shot" data-k="2"><source type="image/avif" srcset="img/s02-m.avif 1100w, img/s02.avif 1920w" sizes="(max-aspect-ratio: 1/1) 178vh, 100vw"><img src="img/s02.webp" alt="" width="1920" height="1072" loading="lazy" decoding="async"></picture>
+      <picture class="shot" data-k="3"><source type="image/avif" srcset="img/s03-m.avif 1100w, img/s03.avif 1920w" sizes="(max-aspect-ratio: 1/1) 178vh, 100vw"><img src="img/s03.webp" alt="" width="1920" height="1072" loading="lazy" decoding="async"></picture>
+      <picture class="shot" data-k="4"><source type="image/avif" srcset="img/s04-m.avif 1100w, img/s04.avif 1920w" sizes="(max-aspect-ratio: 1/1) 178vh, 100vw"><img src="img/s04.webp" alt="" width="1920" height="1072" loading="lazy" decoding="async"></picture>
+      <picture class="shot" data-k="5"><source type="image/avif" srcset="img/s05-m.avif 1100w, img/s05.avif 1920w" sizes="(max-aspect-ratio: 1/1) 178vh, 100vw"><img src="img/s05.webp" alt="" width="1920" height="1072" loading="lazy" decoding="async"></picture>
+      <canvas class="shot shot--orbit" data-k="orbit" id="orbit" width="1376" height="768"></canvas>
+      <picture class="shot" data-k="6"><source type="image/avif" srcset="img/s06-m.avif 1100w, img/s06.avif 1920w" sizes="(max-aspect-ratio: 1/1) 178vh, 100vw"><img src="img/s06.webp" alt="" width="1920" height="1072" loading="lazy" decoding="async"></picture>
+      <picture class="shot" data-k="7"><source type="image/avif" srcset="img/s07-m.avif 1100w, img/s07.avif 1920w" sizes="(max-aspect-ratio: 1/1) 178vh, 100vw"><img src="img/s07.webp" alt="" width="1920" height="1072" loading="lazy" decoding="async"></picture>
+      <picture class="shot" data-k="8"><source type="image/avif" srcset="img/s08-m.avif 1100w, img/s08.avif 1920w" sizes="(max-aspect-ratio: 1/1) 178vh, 100vw"><img src="img/s08.webp" alt="" width="1920" height="1072" loading="lazy" decoding="async"></picture>
+    </div>
+    <div class="obra__scrim" aria-hidden="true"></div>
+
+    <div class="wrap obra__ui">
+      <div class="chaps">
+        <div class="chap is-on" data-c="0"><span class="chap__n">01</span><div><h2 id="h-obra" class="chap__h">Antes de la casa, <span class="soft">un potrero.</span></h2><p class="chap__p">Todo empieza caminando el lote: la pendiente, el suelo, el agua y por dónde sale el sol.</p></div></div>
+        <div class="chap" data-c="1" aria-hidden="true"><span class="chap__n">02</span><div><p class="chap__h">Primero, <span class="soft">lo que no se ve.</span></p><p class="chap__p">Estudio de suelos, cimentación y placa calculadas para ese terreno.</p></div></div>
+        <div class="chap" data-c="2" aria-hidden="true"><span class="chap__n">03</span><div><p class="chap__h">Piso por piso, <span class="soft">a la vista.</span></p><p class="chap__p">Columnas, vigas y placa en concreto, con fotos del avance cada semana.</p></div></div>
+        <div class="chap" data-c="3" aria-hidden="true"><span class="chap__n">04</span><div><p class="chap__h">Muros, ventanería <span class="soft">y madera.</span></p><p class="chap__p">Usted escoge cada material con nosotros antes de comprarlo.</p></div></div>
+        <div class="chap" data-c="4" aria-hidden="true"><span class="chap__n">05</span><div><p class="chap__h">Y un día, <span class="soft">se prenden las luces.</span></p><p class="chap__p">Casa terminada, con piscina, jardín y las llaves en su mano.</p></div></div>
+        <div class="chap" data-c="5" aria-hidden="true"><span class="chap__n">06</span><div><p class="chap__h">Bien hecha <span class="soft">por todos sus lados.</span></p></div></div>
+        <div class="chap" data-c="6" aria-hidden="true"><span class="chap__n">07</span><div><p class="chap__h">Adentro, <span class="soft">la luz hace el resto.</span></p><p class="chap__p">Doble altura, ventanales de piso a techo y madera cálida.</p></div></div>
+        <div class="chap" data-c="7" aria-hidden="true"><span class="chap__n">08</span><div><p class="chap__h">La tarde del Tolima, <span class="soft">desde su terraza.</span></p><div class="actions"><a class="btn" href="#contacto" tabindex="-1">Quiero una casa así</a></div></div></div>
+      </div>
+
+      <ol class="ruler" aria-hidden="true">
+        <li class="is-on">Lote</li><li>Cimientos</li><li>Estructura</li><li>Cerramientos</li><li>Entrega</li><li>Recorrido</li><li>Interior</li><li>Terraza</li>
+      </ol>
+    </div>
+    <div class="obra__meter" aria-hidden="true"><i id="meter"></i></div>
+  </div>
+</section>
+
+<!-- ================= 3 · ANTES / DESPUÉS ================= -->
+<section class="sec ba-sec" id="antes-despues" data-sheet="03|Antes y después" aria-labelledby="h-ba">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="h-ba" class="h2"><span class="on-mouse">Mueva el cursor:</span><span class="on-touch">Deslice la línea:</span> <span class="soft">obra gris o casa terminada.</span></h2>
+      <p class="lead">Misma casa, mismo encuadre. A la izquierda de la línea, la estructura en concreto; a la derecha, el día de la entrega.</p>
+    </div>
+    <div class="ba" id="ba" style="--x:50%">
+      <picture class="ba__img"><source type="image/avif" srcset="img/s03-m.avif 1100w, img/s03.avif 1920w" sizes="(max-width: 1400px) 100vw, 1320px"><img src="img/s03.webp" alt="Casa en obra gris: estructura de concreto con andamios y materiales" width="1920" height="1072" loading="lazy" decoding="async"></picture>
+      <picture class="ba__img ba__after"><source type="image/avif" srcset="img/s05-m.avif 1100w, img/s05.avif 1920w" sizes="(max-width: 1400px) 100vw, 1320px"><img src="img/s05.webp" alt="La misma casa terminada al atardecer, con piscina iluminada y jardín" width="1920" height="1072" loading="lazy" decoding="async"></picture>
+      <span class="ba__tag ba__tag--l" aria-hidden="true">Antes · obra gris</span>
+      <span class="ba__tag ba__tag--r" aria-hidden="true">Después · entrega</span>
+      <span class="ba__line" aria-hidden="true"><i></i></span>
+      <input class="ba__range" id="baRange" type="range" min="0" max="100" value="50" aria-label="Comparar antes y después: deslice para mostrar la obra gris o la casa terminada">
+    </div>
+  </div>
+</section>
+
+<!-- ================= 4 · SERVICIOS ================= -->
+<section class="sec" id="servicios" data-sheet="04|Servicios" aria-labelledby="h-srv">
+  <div class="wrap">
+    <div class="head head--row">
+      <h2 id="h-srv" class="h2">Lo que construimos <span class="soft">en el campo.</span></h2>
+      <p class="lead">Seis frentes de trabajo, el mismo equipo de obra y un solo responsable por proyecto.</p>
+    </div>
+    <div class="idx" data-reveal>
+      <ol class="idx__list" id="idxList">
+        <li><a class="idx__row is-on" href="#contacto" data-img="srv1"><span class="idx__n">01</span><span class="idx__t">Casas campestres llave en mano</span><span class="idx__d">Del lote a la mudanza, con precio por escrito.</span><picture class="idx__thumb"><source type="image/avif" srcset="img/srv1-s.avif"><img src="img/srv1-s.webp" alt="" width="480" height="596" loading="lazy" decoding="async"></picture></a></li>
+        <li><a class="idx__row" href="#contacto" data-img="srv2"><span class="idx__n">02</span><span class="idx__t">Diseño arquitectónico y licencias</span><span class="idx__d">Planos, renders y el trámite de la licencia de construcción.</span><picture class="idx__thumb"><source type="image/avif" srcset="img/srv2-s.avif"><img src="img/srv2-s.webp" alt="" width="480" height="596" loading="lazy" decoding="async"></picture></a></li>
+        <li><a class="idx__row" href="#contacto" data-img="srv3"><span class="idx__n">03</span><span class="idx__t">Remodelaciones y ampliaciones</span><span class="idx__d">Cocinas, baños y un piso más sin perder la casa meses.</span><picture class="idx__thumb"><source type="image/avif" srcset="img/srv3-s.avif"><img src="img/srv3-s.webp" alt="" width="480" height="596" loading="lazy" decoding="async"></picture></a></li>
+        <li><a class="idx__row" href="#contacto" data-img="srv4"><span class="idx__n">04</span><span class="idx__t">Piscinas, kioscos y exteriores</span><span class="idx__d">Piscina, deck, pérgola y jardín dentro del mismo proyecto.</span><picture class="idx__thumb"><source type="image/avif" srcset="img/srv4-s.avif"><img src="img/srv4-s.webp" alt="" width="480" height="596" loading="lazy" decoding="async"></picture></a></li>
+        <li><a class="idx__row" href="#contacto" data-img="srv5"><span class="idx__n">05</span><span class="idx__t">Obra gris y estructura</span><span class="idx__d">Cimentación, columnas y placas con diseño estructural.</span><picture class="idx__thumb"><source type="image/avif" srcset="img/srv5-s.avif"><img src="img/srv5-s.webp" alt="" width="480" height="596" loading="lazy" decoding="async"></picture></a></li>
+        <li><a class="idx__row" href="#contacto" data-img="srv6"><span class="idx__n">06</span><span class="idx__t">Acabados e interiores</span><span class="idx__d">Piedra, madera y carpintería a la medida, instaladas por nosotros.</span><picture class="idx__thumb"><source type="image/avif" srcset="img/srv6-s.avif"><img src="img/srv6-s.webp" alt="" width="480" height="596" loading="lazy" decoding="async"></picture></a></li>
+      </ol>
+      <div class="idx__view" aria-hidden="true">
+        <picture class="idx__pic is-on" data-img="srv1"><source type="image/avif" srcset="img/srv1.avif"><img src="img/srv1.webp" alt="" width="900" height="1117" loading="lazy" decoding="async"></picture>
+        <picture class="idx__pic" data-img="srv2"><source type="image/avif" srcset="img/srv2.avif"><img src="img/srv2.webp" alt="" width="900" height="1117" loading="lazy" decoding="async"></picture>
+        <picture class="idx__pic" data-img="srv3"><source type="image/avif" srcset="img/srv3.avif"><img src="img/srv3.webp" alt="" width="900" height="1117" loading="lazy" decoding="async"></picture>
+        <picture class="idx__pic" data-img="srv4"><source type="image/avif" srcset="img/srv4.avif"><img src="img/srv4.webp" alt="" width="900" height="1117" loading="lazy" decoding="async"></picture>
+        <picture class="idx__pic" data-img="srv5"><source type="image/avif" srcset="img/srv5.avif"><img src="img/srv5.webp" alt="" width="900" height="1117" loading="lazy" decoding="async"></picture>
+        <picture class="idx__pic" data-img="srv6"><source type="image/avif" srcset="img/srv6.avif"><img src="img/srv6.webp" alt="" width="900" height="1117" loading="lazy" decoding="async"></picture>
+        <span class="dim dim--v" aria-hidden="true"><i></i><b>4 : 5</b></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 5 · PROCESO ================= -->
+<section class="sec" id="proceso" data-sheet="05|Proceso" aria-labelledby="h-proc">
+  <div class="wrap">
+    <div class="head head--row">
+      <h2 id="h-proc" class="h2">Cuatro etapas, <span class="soft">un solo responsable.</span></h2>
+      <p class="lead">Desde la primera visita al lote sabe quién responde por su casa y en qué fecha termina cada etapa.</p>
+    </div>
+    <ol class="steps">
+      <li class="step" data-reveal>
+        <div class="step__img"><picture><source type="image/avif" srcset="img/p1-s.avif 480w, img/p1.avif 900w" sizes="(max-width: 640px) 92vw, (max-width: 1100px) 46vw, 310px"><img src="img/p1.webp" srcset="img/p1-s.webp 480w, img/p1.webp 900w" sizes="(max-width: 640px) 92vw, (max-width: 1100px) 46vw, 310px" alt="Equipo revisando planos y una maqueta sobre una mesa de madera" width="900" height="900" loading="lazy" decoding="async" data-parallax></picture></div>
+        <span class="step__n">01</span><h3>Diseñamos con usted</h3><p>Visitamos el lote, escuchamos cómo vive su familia y lo convertimos en planos y presupuesto.</p>
+      </li>
+      <li class="step" data-reveal>
+        <div class="step__img"><picture><source type="image/avif" srcset="img/p2-s.avif 480w, img/p2.avif 900w" sizes="(max-width: 640px) 92vw, (max-width: 1100px) 46vw, 310px"><img src="img/p2.webp" srcset="img/p2-s.webp 480w, img/p2.webp 900w" sizes="(max-width: 640px) 92vw, (max-width: 1100px) 46vw, 310px" alt="Topógrafo con estación total midiendo un lote verde al amanecer" width="900" height="900" loading="lazy" decoding="async" data-parallax></picture></div>
+        <span class="step__n">02</span><h3>Estudiamos el terreno</h3><p>Topografía, estudio de suelos y licencia antes de mover una sola piedra.</p>
+      </li>
+      <li class="step" data-reveal>
+        <div class="step__img"><picture><source type="image/avif" srcset="img/p3-s.avif 480w, img/p3.avif 900w" sizes="(max-width: 640px) 92vw, (max-width: 1100px) 46vw, 310px"><img src="img/p3.webp" srcset="img/p3-s.webp 480w, img/p3.webp 900w" sizes="(max-width: 640px) 92vw, (max-width: 1100px) 46vw, 310px" alt="Maestro de obra pegando bloque con mortero junto a una columna" width="900" height="900" loading="lazy" decoding="async" data-parallax></picture></div>
+        <span class="step__n">03</span><h3>Construimos</h3><p>Un residente de obra a cargo y reporte con fotos cada semana.</p>
+      </li>
+      <li class="step" data-reveal>
+        <div class="step__img"><picture><source type="image/avif" srcset="img/p4-s.avif 480w, img/p4.avif 900w" sizes="(max-width: 640px) 92vw, (max-width: 1100px) 46vw, 310px"><img src="img/p4.webp" srcset="img/p4-s.webp 480w, img/p4.webp 900w" sizes="(max-width: 640px) 92vw, (max-width: 1100px) 46vw, 310px" alt="Entrega de llaves frente a la puerta de madera de una casa nueva" width="900" height="900" loading="lazy" decoding="async" data-parallax></picture></div>
+        <span class="step__n">04</span><h3>Le entregamos las llaves</h3><p>Recorrido final con usted, manuales de la casa y garantía por escrito.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ================= 6 · COMPROMISOS (foto nocturna) ================= -->
+<section class="pledge" id="compromisos" data-sheet="06|Compromisos" aria-labelledby="h-pl">
+  <div class="pledge__bg" aria-hidden="true"><picture><source type="image/avif" srcset="img/noche-m.avif 1100w, img/noche.avif 1920w" sizes="(max-aspect-ratio: 1/1) 178vh, 100vw"><img src="img/noche.webp" alt="" width="1920" height="1072" loading="lazy" decoding="async" data-parallax></picture></div>
+  <div class="wrap pledge__in">
+    <h2 id="h-pl" class="h2">Lo que queda <span class="soft">por escrito.</span></h2>
+    <ol class="pledge__list">
+      <li><span>01</span><p><b>Precio cerrado</b> antes de empezar la obra.</p></li>
+      <li><span>02</span><p><b>Cronograma</b> con fecha de entrega por etapa.</p></li>
+      <li><span>03</span><p><b>Reporte semanal</b> con fotos del avance.</p></li>
+      <li><span>04</span><p><b>Garantía</b> firmada el día de la entrega.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ================= 7 · PREGUNTAS FRECUENTES ================= -->
+<section class="sec" id="preguntas" data-sheet="07|Preguntas" aria-labelledby="h-faq">
+  <div class="wrap faq">
+    <div class="faq__side">
+      <h2 id="h-faq" class="h2">Preguntas <span class="soft">frecuentes.</span></h2>
+      <p class="lead">Si su pregunta no está aquí, escríbanos por WhatsApp y le respondemos en el día.</p>
+      <a class="btn btn--line" href="https://wa.me/573115014713?text=Hola%20Bosco%2C%20tengo%20una%20pregunta%20sobre%20mi%20proyecto." target="_blank" rel="noopener"><img src="img/icons/whatsapp.svg" alt="" width="20" height="20">Preguntar por WhatsApp</a>
+    </div>
+    <div class="faq__list" id="faq">
+      <details name="faq" open>
+        <summary>¿Construyen en fincas y lotes rurales fuera de Ibagué?</summary>
+        <div class="faq__a"><p>Sí. Trabajamos en Ibagué y en municipios del Tolima. Antes de cotizar visitamos el lote para revisar el acceso, la pendiente y los servicios disponibles.</p></div>
+      </details>
+      <details name="faq">
+        <summary>¿Necesito tener el lote antes de llamarlos?</summary>
+        <div class="faq__a"><p>No. Si todavía está buscando terreno, le ayudamos a revisar si un lote sirve para lo que quiere construir antes de que lo compre.</p></div>
+      </details>
+      <details name="faq">
+        <summary>¿Ustedes tramitan la licencia de construcción?</summary>
+        <div class="faq__a"><p>Sí. Preparamos los planos arquitectónicos y estructurales y acompañamos el trámite ante la curaduría o la oficina de planeación del municipio.</p></div>
+      </details>
+      <details name="faq">
+        <summary>¿El precio puede cambiar durante la obra?</summary>
+        <div class="faq__a"><p>Firmamos un precio cerrado sobre unos planos y materiales definidos. Solo cambia si usted decide modificar el diseño o los acabados, y todo cambio se aprueba por escrito antes de hacerlo.</p></div>
+      </details>
+      <details name="faq">
+        <summary>¿Cuánto tiempo tarda una casa?</summary>
+        <div class="faq__a"><p>Depende del tamaño, del terreno y del tiempo de la licencia. Con los planos aprobados le entregamos un cronograma con la fecha de cada etapa.</p></div>
+      </details>
+      <details name="faq">
+        <summary>¿Puedo diseñar mi propia casa o usar planos que ya tengo?</summary>
+        <div class="faq__a"><p>Sí. Podemos diseñarla desde cero con usted o construir sobre sus planos, después de revisarlos con nuestro equipo de diseño y estructura.</p></div>
+      </details>
+      <details name="faq">
+        <summary>¿Cómo sé cómo va la obra si no vivo cerca?</summary>
+        <div class="faq__a"><p>Cada semana recibe fotos y un resumen del avance por WhatsApp, y puede visitar la obra cuando quiera con el residente.</p></div>
+      </details>
+      <details name="faq">
+        <summary>¿Qué incluye la garantía?</summary>
+        <div class="faq__a"><p>La estructura, las instalaciones y los acabados que entregamos. El alcance y los plazos quedan escritos en el acta de entrega.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 8 · CONTACTO ================= -->
+<section class="contact" id="contacto" data-sheet="08|Contacto" aria-labelledby="h-ct">
+  <div class="contact__bg" aria-hidden="true"><picture><source type="image/avif" srcset="img/contacto-m.avif 1100w, img/contacto.avif 1920w" sizes="100vw"><img src="img/contacto.webp" alt="" width="1920" height="814" loading="lazy" decoding="async"></picture></div>
+  <div class="wrap contact__in">
+    <div class="contact__copy">
+      <h2 id="h-ct" class="h2">Cuéntenos <span class="soft">de su lote.</span></h2>
+      <p class="lead">Le respondemos con una primera idea de costos y una fecha para visitar el terreno.</p>
+      <ul class="contact__list">
+        <li><span>WhatsApp</span><a href="https://wa.me/573115014713" target="_blank" rel="noopener">311 501 4713</a></li>
+        <li><span>Llamar</span><a href="tel:+573115014713">+57 311 501 4713</a></li>
+        <li><span>Correo</span><a href="mailto:JS.castrocabezas@gmail.com">JS.castrocabezas@gmail.com</a></li>
+        <li><span>Ciudad</span><p>Ibagué, Tolima, Colombia</p></li>
+      </ul>
+    </div>
+    <form class="form" id="form" novalidate>
+      <div class="field">
+        <label for="f-nombre">Nombre</label>
+        <input id="f-nombre" name="nombre" autocomplete="name" required>
+        <p class="err" id="e-nombre"></p>
+      </div>
+      <div class="field">
+        <label for="f-tel">Celular</label>
+        <input id="f-tel" name="celular" type="tel" inputmode="tel" autocomplete="tel">
+        <p class="err" id="e-tel"></p>
+      </div>
+      <div class="field">
+        <label for="f-lugar">¿Dónde está el lote?</label>
+        <input id="f-lugar" name="lugar" placeholder="Municipio o vereda">
+      </div>
+      <div class="field">
+        <label for="f-tipo">Proyecto</label>
+        <select id="f-tipo" name="tipo">
+          <option>Casa campestre llave en mano</option>
+          <option>Diseño y licencia</option>
+          <option>Remodelación o ampliación</option>
+          <option>Piscina y exteriores</option>
+          <option>Otro</option>
+        </select>
+      </div>
+      <div class="field field--full">
+        <label for="f-msg">¿Qué tiene en mente?</label>
+        <textarea id="f-msg" name="mensaje" rows="3"></textarea>
+      </div>
+      <button class="btn field--full" type="submit"><img src="img/icons/whatsapp.svg" alt="" width="20" height="20">Enviar por WhatsApp</button>
+      <p class="form__ok field--full" id="ok" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <a class="logo" href="#inicio" aria-label="Bosco Hábitat Rural, volver al inicio">
+      <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M5 33h30M10 33V19l10-9 10 9v14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 33V22M16 26l4-4 4 4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="logo__txt"><b>Bosco</b><small>Hábitat Rural</small></span>
+    </a>
+    <p class="foot__c">Bosco Hábitat Rural SAS · Ibagué, Tolima, Colombia · © 2026</p>
+    <nav class="foot__nav" aria-label="Pie de página">
+      <a href="#servicios">Servicios</a><a href="#preguntas">Preguntas</a><a href="#contacto">Contacto</a>
+    </nav>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/573115014713?text=Hola%20Bosco%2C%20quiero%20cotizar%20una%20casa." target="_blank" rel="noopener" aria-label="Escribir a Bosco por WhatsApp"><img src="img/icons/whatsapp.svg" alt="" width="30" height="30"></a>
+
+<script src="js/bosco.js?v=11" defer></script>
+</body>
+</html>
